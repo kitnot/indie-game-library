@@ -59,6 +59,19 @@ const APPIDS = {
   'lethal-company': 1966720,
   subnautica: 264710,
   'stanley-parable': 1703340,
+  // newly added modern indies
+  inscryption: 1092790,
+  stray: 1332010,
+  dredge: 1562430,
+  'neon-white': 1533420,
+  'death-s-door': 894020,
+  unpacking: 1135690,
+  signalis: 1262350,
+  cocoon: 1497440,
+  'animal-well': 813230,
+  pentiment: 1205520,
+  ultrakill: 1229490,
+  'nine-sols': 1809540,
 }
 
 const CDN = 'https://cdn.cloudflare.steamstatic.com/steam/apps'

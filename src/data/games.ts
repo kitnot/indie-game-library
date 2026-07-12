@@ -700,6 +700,168 @@ const RAW_GAMES: Game[] = [
   },
 
   /* --------------------------------------------------------------- *
+   * Newly added modern indies. Official posters + gameplay
+   * screenshots are pulled from Steam (see scripts/fetch-steam.mjs
+   * and data/media.ts), exactly like the seed games above.
+   * --------------------------------------------------------------- */
+  {
+    id: 'inscryption',
+    title: 'Inscryption',
+    developer: 'Daniel Mullins Games',
+    year: 2021,
+    genre: 'Roguelike',
+    tagline: 'A dark deckbuilder that keeps breaking its own rules.',
+    description:
+      'An inky-black, card-based odyssey blending roguelike deckbuilding, escape-room puzzles and psychological horror. Nothing is quite what it seems as the game itself becomes the mystery — a multi-award-winning descent full of unforgettable twists.',
+    tags: ['Deckbuilder', 'Horror', 'Story-rich', 'Roguelike'],
+    rating: 89,
+    platforms: ['PC', 'Switch', 'PS4', 'PS5'],
+  },
+  {
+    id: 'stray',
+    title: 'Stray',
+    developer: 'BlueTwelve Studio',
+    year: 2022,
+    genre: 'Adventure',
+    tagline: 'Roam a neon cyber-city as a lost stray cat.',
+    description:
+      'A third-person adventure where you play a stray cat trying to escape a decaying, neon-drenched cybercity of robots. Solve environmental puzzles, sneak past dangers, and unravel a mystery alongside a little drone companion — all from a cat’s point of view.',
+    tags: ['Atmospheric', 'Exploration', 'Cats', 'Cyberpunk'],
+    rating: 83,
+    platforms: ['PC', 'Switch', 'PS4', 'PS5', 'Xbox'],
+  },
+  {
+    id: 'dredge',
+    title: 'Dredge',
+    developer: 'Black Salt Games',
+    year: 2023,
+    genre: 'Adventure',
+    tagline: 'A sinister fishing adventure in cursed waters.',
+    description:
+      'A single-player fishing adventure with a creeping sense of dread. Sell your catch by day, upgrade your trawler, and dredge up long-buried secrets by night — but the deeper you go, the stranger and more terrifying the waters become.',
+    tags: ['Fishing', 'Eldritch', 'Exploration', 'Atmospheric'],
+    rating: 82,
+    platforms: ['PC', 'Switch', 'PS4', 'PS5', 'Xbox'],
+  },
+  {
+    id: 'neon-white',
+    title: 'Neon White',
+    developer: 'Angel Matrix',
+    year: 2022,
+    genre: 'Shooter',
+    tagline: 'Speedrun heaven as an assassin of demons.',
+    description:
+      'A lightning-fast first-person action game about killing demons in Heaven. Discard cards to attack or to unlock movement abilities, chaining perfect routes through each level as you chase the leaderboard — wrapped in a stylish, wildly funny visual-novel story.',
+    tags: ['Speedrun', 'Fast-paced', 'Cards', 'Stylish'],
+    rating: 88,
+    platforms: ['PC', 'Switch', 'PS4', 'PS5', 'Xbox'],
+  },
+  {
+    id: 'death-s-door',
+    title: 'Death’s Door',
+    developer: 'Acid Nerve',
+    year: 2021,
+    genre: 'Adventure',
+    tagline: 'A crow reaping souls in a charming, grim world.',
+    description:
+      'An isometric action-adventure starring a small crow who reaps souls for a bureaucratic afterlife. When your assigned soul is stolen, you set off through a beautiful, melancholy world of tight combat, clever puzzles and unforgettable, oversized bosses.',
+    tags: ['Action', 'Exploration', 'Bosses', 'Atmospheric'],
+    rating: 85,
+    platforms: ['PC', 'Switch', 'PS4', 'PS5', 'Xbox'],
+  },
+  {
+    id: 'unpacking',
+    title: 'Unpacking',
+    developer: 'Witch Beam',
+    year: 2021,
+    genre: 'Puzzle',
+    tagline: 'A zen puzzle about unpacking a life, box by box.',
+    description:
+      'A meditative block-fitting puzzle game about the familiar act of pulling belongings out of boxes and finding a place for them in a new home. Across eight moves over a lifetime, you piece together an intimate story told entirely through the objects a person keeps.',
+    tags: ['Cozy', 'Relaxing', 'Wholesome', 'Story-rich'],
+    rating: 84,
+    platforms: ['PC', 'Switch', 'PS4', 'PS5', 'Xbox', 'Mobile'],
+  },
+  {
+    id: 'signalis',
+    title: 'Signalis',
+    developer: 'rose-engine',
+    year: 2022,
+    genre: 'Horror',
+    tagline: 'A retro sci-fi survival horror of dread and love.',
+    description:
+      'A classic-style survival horror set in a bleak retro-futurist universe. As the android Elster, search a decaying facility, manage scarce resources and solve intricate puzzles while a haunting, dreamlike story about memory and longing unfolds.',
+    tags: ['Survival Horror', 'Retro', 'Story-rich', 'Atmospheric'],
+    rating: 85,
+    platforms: ['PC', 'Switch', 'PS4', 'Xbox'],
+  },
+  {
+    id: 'cocoon',
+    title: 'Cocoon',
+    developer: 'Geometric Interactive',
+    year: 2023,
+    genre: 'Puzzle',
+    tagline: 'Worlds within worlds, nested inside orbs.',
+    description:
+      'A gorgeously minimal puzzle-adventure from the lead designers of Limbo and Inside. Leap between worlds trapped inside orbs, carrying each on your back and nesting them within one another to solve elegant, mind-expanding puzzles.',
+    tags: ['Cerebral', 'Atmospheric', 'Minimalist', 'Exploration'],
+    rating: 86,
+    platforms: ['PC', 'Switch', 'PS4', 'PS5', 'Xbox'],
+  },
+  {
+    id: 'animal-well',
+    title: 'Animal Well',
+    developer: 'Billy Basso',
+    year: 2024,
+    genre: 'Metroidvania',
+    tagline: 'A tiny, eerie labyrinth full of secrets.',
+    description:
+      'A haunting pixel-art metroidvania built almost entirely by one person over seven years. Explore a mysterious, glowing underworld of animals, solve environmental puzzles with clever tools, and uncover layers of secrets the community is still decoding.',
+    tags: ['Secrets', 'Pixel Art', 'Exploration', 'Atmospheric'],
+    rating: 88,
+    platforms: ['PC', 'Switch', 'PS5'],
+  },
+  {
+    id: 'pentiment',
+    title: 'Pentiment',
+    developer: 'Obsidian Entertainment',
+    year: 2022,
+    genre: 'Adventure',
+    tagline: 'A hand-illustrated murder mystery in 16th-century Bavaria.',
+    description:
+      'A narrative-driven adventure set in a Bavarian abbey across 25 years, rendered as a living illuminated manuscript. As artist Andreas Maler, investigate murders, make hard choices with lasting consequences, and shape a community’s history through your words.',
+    tags: ['Story-rich', 'Choices Matter', 'Historical', 'Detective'],
+    rating: 86,
+    platforms: ['PC', 'Switch', 'PS4', 'PS5', 'Xbox'],
+  },
+  {
+    id: 'ultrakill',
+    title: 'ULTRAKILL',
+    developer: 'Arsi “Hakita” Patala',
+    year: 2020,
+    genre: 'Shooter',
+    tagline: 'Blood is fuel in this retro hyper-violent FPS.',
+    description:
+      'A fast, stylish retro first-person shooter fusing the movement of Quake with the combo-scoring of character-action games. Machines fight for blood, and only the best killers survive — dash, slam and shoot through hordes to a pounding soundtrack.',
+    tags: ['Fast-paced', 'Retro', 'Score-attack', 'Stylish'],
+    rating: 91,
+    platforms: ['PC'],
+  },
+  {
+    id: 'nine-sols',
+    title: 'Nine Sols',
+    developer: 'Red Candle Games',
+    year: 2024,
+    genre: 'Metroidvania',
+    tagline: 'A “Sekiro-like” hand-drawn Taopunk metroidvania.',
+    description:
+      'A deflection-focused, hand-drawn action-platformer set in a lush “Taopunk” world. Master precise parry combat, explore an intricate interconnected land, and follow a vengeful hero’s story steeped in Taoist mythology and striking art.',
+    tags: ['Hand-drawn', 'Difficult', 'Parry', 'Story-rich'],
+    rating: 90,
+    platforms: ['PC', 'Switch', 'PS5', 'Xbox'],
+  },
+
+  /* --------------------------------------------------------------- *
    * Legitimately FREE / open-source indies. Every downloadUrl below
    * points at an official, legal source (developer site, itch.io,
    * GitHub releases or the project's own site) — never a warez site.
@@ -925,6 +1087,13 @@ const DOWNLOAD_META: Record<string, DownloadMeta> = {
   // Developers who sell DRM-free builds directly from their own sites.
   'factorio': { downloadSource: 'Developer', downloadUrl: 'https://www.factorio.com/', drmFree: true },
   'rimworld': { downloadSource: 'Developer', downloadUrl: 'https://rimworldgame.com/', drmFree: true },
+
+  // Newly added titles that also sell DRM-free on GOG (search fallback).
+  'inscryption': { downloadSource: 'GOG', drmFree: true },
+  'death-s-door': { downloadSource: 'GOG', drmFree: true },
+  'dredge': { downloadSource: 'GOG', drmFree: true },
+  'signalis': { downloadSource: 'GOG', drmFree: true },
+  'unpacking': { downloadSource: 'GOG', drmFree: true },
 }
 
 /**
@@ -986,6 +1155,18 @@ const PRICES: Record<string, number> = {
   'lethal-company': 9.99,
   'subnautica': 29.99,
   'stanley-parable': 24.99,
+  'inscryption': 19.99,
+  'stray': 29.99,
+  'dredge': 24.99,
+  'neon-white': 24.99,
+  'death-s-door': 19.99,
+  'unpacking': 19.99,
+  'signalis': 19.99,
+  'cocoon': 24.99,
+  'animal-well': 24.99,
+  'pentiment': 19.99,
+  'ultrakill': 24.99,
+  'nine-sols': 29.99,
 }
 
 /**
@@ -1019,6 +1200,18 @@ const DISCOUNTS: Record<string, number> = {
   'pizza-tower': 10,
   // one of the new (paid on Steam) open-source titles can go on sale too
   'mindustry': 20,
+  // newly added modern indies on sale
+  'inscryption': 40,
+  'stray': 30,
+  'dredge': 30,
+  'neon-white': 40,
+  'death-s-door': 50,
+  'unpacking': 40,
+  'signalis': 25,
+  'cocoon': 20,
+  'pentiment': 30,
+  'ultrakill': 20,
+  'nine-sols': 15,
 }
 
 /** Seed games enriched with official Steam media, download links, prices and discounts. */
