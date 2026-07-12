@@ -72,6 +72,14 @@ const APPIDS = {
   pentiment: 1205520,
   ultrakill: 1229490,
   'nine-sols': 1809540,
+  // free / open-source titles that also have an official Steam page
+  // (free or enhanced edition) — used only for official media here.
+  'cave-story': 200900, // Cave Story+
+  'dwarf-fortress-classic': 975370, // Dwarf Fortress (Steam edition)
+  openttd: 1536610, // OpenTTD (free on Steam)
+  wesnoth: 599390, // The Battle for Wesnoth (free on Steam)
+  mindustry: 1127400,
+  'shattered-pixel-dungeon': 1769170,
 }
 
 const CDN = 'https://cdn.cloudflare.steamstatic.com/steam/apps'

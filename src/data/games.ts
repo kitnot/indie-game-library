@@ -1,5 +1,6 @@
 import type { Game } from '../types'
 import { MEDIA } from './media'
+import { MEDIA_EXTRA } from './mediaExtra'
 
 /**
  * Curated indie games with factual details. Official cover art, gameplay
@@ -1218,6 +1219,7 @@ const DISCOUNTS: Record<string, number> = {
 export const SEED_GAMES: Game[] = RAW_GAMES.map((g) => ({
   ...g,
   ...MEDIA[g.id],
+  ...MEDIA_EXTRA[g.id],
   ...DOWNLOAD_META[g.id],
   price: PRICES[g.id],
   discountPercent: DISCOUNTS[g.id],

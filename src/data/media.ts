@@ -398,4 +398,40 @@ export const MEDIA: Record<string, Media> = {
     storeUrl: "https://store.steampowered.com/app/1809540/",
     screenshotUrls: ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_514e766f27fcfccf375c85a842099d53e9542258.1920x1080.jpg?t=1782464830","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_a48f85ae073148d13332b1a7741a764a046f83be.1920x1080.jpg?t=1782464830","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_75017574e6cac5233b32492509fe47825dc530bf.1920x1080.jpg?t=1782464830","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_bf5096e3682d7d2fb1d3fa7cccb5398fb934144a.1920x1080.jpg?t=1782464830","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_4be552cc9f6b03f0918e55b17145d3f5cbd36065.1920x1080.jpg?t=1782464830"],
   },
+  "cave-story": {
+    // Cave Story+ — appid 200900
+    coverUrl: "https://cdn.cloudflare.steamstatic.com/steam/apps/200900/library_600x900_2x.jpg",
+    storeUrl: "https://store.steampowered.com/app/200900/",
+    screenshotUrls: ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/7994e97f90eda625856793b52147ae5dba6f8221/ss_7994e97f90eda625856793b52147ae5dba6f8221.1920x1080.jpg?t=1781395150","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/96b070abddf72b12eeceacf96c73be772b1715ee/ss_96b070abddf72b12eeceacf96c73be772b1715ee.1920x1080.jpg?t=1781395150","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/e9d4c0f0b0a44b3025d74b4f43471078fb9936e2/ss_e9d4c0f0b0a44b3025d74b4f43471078fb9936e2.1920x1080.jpg?t=1781395150","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/9976cbb8c8857520cc9ea0a175777a760701c1f5/ss_9976cbb8c8857520cc9ea0a175777a760701c1f5.1920x1080.jpg?t=1781395150","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/c8aa12807e840307e2ba1f1643ad257fc71c5717/ss_c8aa12807e840307e2ba1f1643ad257fc71c5717.1920x1080.jpg?t=1781395150"],
+  },
+  "dwarf-fortress-classic": {
+    // Dwarf Fortress — appid 975370
+    coverUrl: "https://cdn.cloudflare.steamstatic.com/steam/apps/975370/library_600x900_2x.jpg",
+    storeUrl: "https://store.steampowered.com/app/975370/",
+    screenshotUrls: ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/72780d67585fda02ff95373c9cfc0a7b35193341/ss_72780d67585fda02ff95373c9cfc0a7b35193341.1920x1080.jpg?t=1779740424","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/539fd25e713be0c3f995b71256971d774934c41c/ss_539fd25e713be0c3f995b71256971d774934c41c.1920x1080.jpg?t=1779740424","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_a1478493de292f1c57a9522d00ee5b692ce0e4c7.1920x1080.jpg?t=1779740424","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_f8aa4e5f896a8ecb7abf3a8c7c4ae176ba40f3ae.1920x1080.jpg?t=1779740424","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/975370/ss_98914e3d8d8cc28ddd94052fedef226ed1bba172.1920x1080.jpg?t=1779740424"],
+  },
+  "openttd": {
+    // OpenTTD — appid 1536610
+    coverUrl: "https://cdn.cloudflare.steamstatic.com/steam/apps/1536610/library_600x900_2x.jpg",
+    storeUrl: "https://store.steampowered.com/app/1536610/",
+    screenshotUrls: ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_c9a92a42367f9a8d9b753db033ed4e9936e8c5f8.1920x1080.jpg?t=1773680448","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_8ca5fbab351d4b8c0aa448e74e20a8eb9c1ef6ba.1920x1080.jpg?t=1773680448","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7aa0cf0c2a0d8815956fc1f89aebcb417feae2e3.1920x1080.jpg?t=1773680448","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_8994cb799dfad2e4ba93b9f29943ceb6aeaacaf3.1920x1080.jpg?t=1773680448","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1536610/ss_7ed31f573f29f898608a0f60e9002008e20a1107.1920x1080.jpg?t=1773680448"],
+  },
+  "wesnoth": {
+    // Battle for Wesnoth — appid 599390
+    coverUrl: "https://cdn.cloudflare.steamstatic.com/steam/apps/599390/library_600x900_2x.jpg",
+    storeUrl: "https://store.steampowered.com/app/599390/",
+    screenshotUrls: ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599390/ss_634ece7cfb5ee74d354a9355649e6a0977088e69.1920x1080.jpg?t=1713205573","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599390/ss_725b764a4be8e097024050f1729447ae762444e8.1920x1080.jpg?t=1713205573","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599390/ss_1ecc14c0bce636bd2a23187bb3628e556193701d.1920x1080.jpg?t=1713205573","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599390/ss_02da38b2c1e663933c89b8f2565bfca69a286c5e.1920x1080.jpg?t=1713205573","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599390/ss_d6cefdca6d30c7a7d5a7dd721263779e0a795f9c.1920x1080.jpg?t=1713205573"],
+  },
+  "mindustry": {
+    // Mindustry — appid 1127400
+    coverUrl: "https://cdn.cloudflare.steamstatic.com/steam/apps/1127400/library_600x900_2x.jpg",
+    storeUrl: "https://store.steampowered.com/app/1127400/",
+    screenshotUrls: ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/ss_19dbb62a615fc63788cf499ab948947fe365a9d2.1920x1080.jpg?t=1776201279","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/ss_e072ee95cfadac2674575814218137caaad2ee69.1920x1080.jpg?t=1776201279","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/ss_d332d08a91caa2a8fe9504c3e11f15ec220d521c.1920x1080.jpg?t=1776201279","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/ss_6dec4c801cd7ddca04a04ad97a0e85e4c315f9a2.1920x1080.jpg?t=1776201279","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/ss_4394351c612e1114b2b3d945e2b2d80d00bb2dcb.1920x1080.jpg?t=1776201279"],
+  },
+  "shattered-pixel-dungeon": {
+    // Shattered Pixel Dungeon — appid 1769170
+    coverUrl: "https://cdn.cloudflare.steamstatic.com/steam/apps/1769170/library_600x900_2x.jpg",
+    storeUrl: "https://store.steampowered.com/app/1769170/",
+    screenshotUrls: ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1769170/ss_30fd02263e170195d261b82be1db8fbb760f84a4.1920x1080.jpg?t=1772815968","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1769170/ss_9be8b7751432e194b277a4b7715d4462f1a702b7.1920x1080.jpg?t=1772815968","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1769170/ss_a3ae760a959c19fedc88f4c6c65fc25191c1f1a9.1920x1080.jpg?t=1772815968","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1769170/ss_378152702dcade4c3824073732a0f974ad4c371d.1920x1080.jpg?t=1772815968","https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1769170/ss_2dc5eef343bfaaad9f209926fa7b0ab0ca5fae12.1920x1080.jpg?t=1772815968"],
+  },
 }
